@@ -99,9 +99,6 @@ Full workflow canvas in n8n:
 - A confidence-scoring and validation gate means low-quality extractions are caught and routed for human review instead of silently polluting the CRM.
 - Designed and tuned for a real small-business inbox volume (~10 RFQs/day), with error handling that keeps failed emails unread so nothing is silently dropped.
 
-*(Add measured numbers here once you have production data to point to — e.g. number of RFQs processed, manual-review rate, average time saved per RFQ.)*
-
----
 
 ## Screenshots
 
