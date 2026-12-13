@@ -122,6 +122,6 @@ Full workflow canvas in n8n:
 
 ## Notes
 
-The workflow file is in [`workflow/`](workflow/), with setup steps in [`workflow/README.md`](workflow/README.md). Credentials, spreadsheet IDs, chat IDs and account IDs have been removed; add your own after importing.
-
-The published file is a later revision of the design above. It runs fully locally (Docling OCR instead of Mistral OCR, and a local Ollama model), and it masks personal data (names, emails, phones, IDs, IBANs) before any text reaches the model. This is an earlier version of the project; the current system adds a product database, three AI agents, priced PDF quotes and a human review step.
+- Workflow file and setup: [`workflow/`](workflow/)
+- Credentials, sheet IDs, chat IDs and account IDs are removed.
+- The file is a later revision of this design: Docling OCR and a local Ollama model instead of Mistral OCR, plus masking of personal data before the LLM.
